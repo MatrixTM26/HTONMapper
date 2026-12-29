@@ -88,4 +88,4 @@ Only scan hosts and networks you own or are explicitly authorized to test. Unaut
 
 ## Contact
 
-[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
